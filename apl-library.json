@@ -1,0 +1,20 @@
+{
+  "name": "django_seal",
+  "package": "django-seal",
+  "version": "1.0.0",
+  "title": "مكتبة django_seal — مكتبة seal للغة APL للغة APL",
+  "description": "مكتبة seal للغة APL. كلمات عربية للغة APL تلف حزمة seal.",
+  "entry": "django_seal_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "django-seal"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "django_seal"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-django_seal"
+}
